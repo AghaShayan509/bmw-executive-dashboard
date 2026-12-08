@@ -1,5 +1,7 @@
 # BMW Group global executive dashboard (Power BI)
 
+> **Live interactive web version (no installation required):** [Open Live BMW Executive Dashboard](https://aghashayan509.github.io/bmw-dashboard-live/)
+
 ![BMW Group M4 Studio Visual](assets/bmw-dark-hero.jpg)
 
 A 4-page **Power BI Project (`.pbip`)** analyzing **BMW Group FY 2024–2025** global vehicle deliveries, battery-electric (BEV) adoption, regional performance, model-series profitability, and automotive EBIT margins.
