@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="55%" stop-color="#0D121C"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="sidebarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0A0E16"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151C2B"/>
+      <stop offset="100%" stop-color="#101521"/>
+    </linearGradient>
+    <linearGradient id="sapphireLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A0E3"/>
+      <stop offset="50%" stop-color="#1C69D4"/>
+      <stop offset="100%" stop-color="#E2231A"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="62%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#1C69D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1C69D4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Architectural Canvas -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#topGlow)"/>
+
+  <!-- Left Executive Navigation Rail (220px) -->
+  <rect x="0" y="0" width="220" height="900" fill="url(#sidebarGrad)"/>
+  <line x1="220" y1="0" x2="220" y2="900" stroke="#1E283B" stroke-width="1.2"/>
+
+  <!-- BMW Roundel Emblem -->
+  <g transform="translate(82, 26)">
+    <circle cx="28" cy="28" r="27" fill="#0A0E16" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="28" cy="28" r="19" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+    <path d="M28 9A19 19 0 0 0 9 28H28V9Z" fill="#1C69D4"/>
+    <path d="M28 47A19 19 0 0 0 47 28H28V47Z" fill="#1C69D4"/>
+    <line x1="28" y1="9" x2="28" y2="47" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="9" y1="28" x2="47" y2="28" stroke="#CBD5E1" stroke-width="1.1"/>
+  </g>
+
+  <!-- Brand Wordmark & M-Stripes -->
+  <text x="110" y="106" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="2.2">BMW GROUP</text>
+  <text x="110" y="123" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#64748B" letter-spacing="1.6">EXECUTIVE SUITE</text>
+  <g transform="translate(88, 134)">
+    <polygon points="5,0 16,0 11,8 0,8" fill="#00A0E3"/>
+    <polygon points="19,0 30,0 25,8 14,8" fill="#1C69D4"/>
+    <polygon points="33,0 44,0 39,8 28,8" fill="#E2231A"/>
+  </g>
+  <line x1="24" y1="164" x2="196" y2="164" stroke="#1E283B" stroke-width="1"/>
+  <text x="26" y="190" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.5">NAVIGATION</text>
+
+  <!-- Bottom Sidebar Live Status Badge -->
+  <rect x="20" y="826" width="180" height="52" rx="12" fill="#121826" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="38" cy="846" r="4" fill="#10B981"/>
+  <text x="50" y="850" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">FY 2024–2025 LIVE</text>
+  <text x="34" y="866" font-family="Segoe UI, sans-serif" font-size="9" fill="#64748B">Audited Global Deliveries</text>
+
+  <!-- Top Header Strip -->
+  <text x="246" y="38" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Executive Sales &amp; Electrification Dashboard</text>
+  <text x="246" y="57" font-family="Segoe UI, sans-serif" font-size="11" fill="#94A3B8">Global Deliveries · BEV Transition · Automotive EBIT · BMW M Division</text>
+  <rect x="246" y="68" width="1330" height="2" rx="1" fill="url(#sapphireLine)" opacity="0.75"/>
+
+  <!-- Slicer Bar Frame -->
+  <rect x="246" y="82" width="1330" height="46" rx="12" fill="#111724" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- TOP 5 KPI BENTO CARDS (Row 1: y=142, h=116) -->
+  <g filter="url(#softGlow)">
+    <!-- KPI 1 -->
+    <rect x="246" y="142" width="254" height="114" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="246" y="142" width="254" height="3" rx="1.5" fill="#1C69D4"/>
+    <!-- KPI 2 -->
+    <rect x="515" y="142" width="254" height="114" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="515" y="142" width="254" height="3" rx="1.5" fill="#00A0E3"/>
+    <!-- KPI 3 -->
+    <rect x="784" y="142" width="254" height="114" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="784" y="142" width="254" height="3" rx="1.5" fill="#10B981"/>
+    <!-- KPI 4 -->
+    <rect x="1053" y="142" width="254" height="114" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="1053" y="142" width="254" height="3" rx="1.5" fill="#38BDF8"/>
+    <!-- KPI 5 -->
+    <rect x="1322" y="142" width="254" height="114" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="1322" y="142" width="254" height="3" rx="1.5" fill="#E2231A"/>
+  </g>
+
+  <!-- ROW 2: Hero Banner (Left) + Monthly BEV Trajectory (Center) + On-Time Gauge (Right) -->
+  <g filter="url(#softGlow)">
+    <rect x="246" y="272" width="440" height="286" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="702" y="272" width="570" height="286" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="1288" y="272" width="288" height="286" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+  </g>
+
+  <!-- ROW 3: Top Models Bar (Left) + Regional Mix Column (Mid) + Powertrain Donut (Right-1) + Payment Donut (Right-2) -->
+  <g filter="url(#softGlow)">
+    <rect x="246" y="574" width="480" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="742" y="574" width="410" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="1168" y="574" width="408" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+  </g>
+</svg>

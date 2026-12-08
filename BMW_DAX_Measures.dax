@@ -1,0 +1,96 @@
+// =========================================================================
+// BMW GROUP GLOBAL EXECUTIVE DASHBOARD — POWER BI DAX MEASURES
+// Create a dedicated "_Measures" table in Power BI Desktop (Enter Data -> _Measures)
+// and paste these measures in.
+// =========================================================================
+
+// 1. CORE VOLUME & REVENUE KPIs
+Total Deliveries =
+SUM ( BMW_Sales_Fact[Deliveries] )
+
+Total BEV Units =
+SUM ( BMW_Sales_Fact[BEV_Units] )
+
+BEV Share % =
+DIVIDE ( [Total BEV Units], [Total Deliveries], 0 )
+
+Electrified (xEV) Share % =
+DIVIDE (
+    SUM ( BMW_Sales_Fact[BEV_Units] ) + SUM ( BMW_Sales_Fact[PHEV_Units] ),
+    [Total Deliveries],
+    0
+)
+
+Group Revenue (€) =
+SUM ( BMW_Sales_Fact[Revenue_EUR] )
+
+Group Revenue (€B) =
+DIVIDE ( [Group Revenue (€)], 1000000000, 0 )
+
+Automotive EBIT (€) =
+SUM ( BMW_Sales_Fact[EBIT_Profit_EUR] )
+
+Auto EBIT Margin % =
+DIVIDE ( [Automotive EBIT (€)], [Group Revenue (€)], 0 )
+
+BMW M Deliveries =
+CALCULATE (
+    [Total Deliveries],
+    BMW_Models_Dim[IsMDivision] = 1
+)
+
+Avg On-Time Delivery % =
+AVERAGE ( BMW_Sales_Fact[OnTimeDeliveryRate] )
+
+Avg Transaction Price (€) =
+DIVIDE ( [Group Revenue (€)], [Total Deliveries], 0 )
+
+
+// 2. YEAR-OVER-YEAR (YoY) INTELLIGENCE
+Deliveries LY =
+CALCULATE ( [Total Deliveries], SAMEPERIODLASTYEAR ( BMW_Calendar_Dim[Date] ) )
+
+Deliveries YoY % =
+DIVIDE ( [Total Deliveries] - [Deliveries LY], [Deliveries LY], 0 )
+
+BEV Units LY =
+CALCULATE ( [Total BEV Units], SAMEPERIODLASTYEAR ( BMW_Calendar_Dim[Date] ) )
+
+BEV YoY % =
+DIVIDE ( [Total BEV Units] - [BEV Units LY], [BEV Units LY], 0 )
+
+Revenue LY (€) =
+CALCULATE ( [Group Revenue (€)], SAMEPERIODLASTYEAR ( BMW_Calendar_Dim[Date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Group Revenue (€)] - [Revenue LY (€)], [Revenue LY (€)], 0 )
+
+
+// 3. WHAT-IF SIMULATION PARAMETERS (Video 2 Style Sliders in Power BI!)
+// First create 2 Numeric Range Parameters in Power BI:
+//   Modeling -> New Parameter -> Numeric Range:
+//     1) 'Demand Forecast %'  (Min: -0.15, Max: 0.20, Increment: 0.01, Default: 0)
+//     2) 'BEV Mix Shift %'    (Min: -0.05, Max: 0.15, Increment: 0.01, Default: 0)
+
+Simulated Deliveries =
+[Total Deliveries] * ( 1 + SELECTEDVALUE ( 'Demand Forecast %'[Demand Forecast %], 0 ) )
+
+Simulated BEV Share % =
+MIN ( 0.60, MAX ( 0.05, [BEV Share %] + SELECTEDVALUE ( 'BEV Mix Shift %'[BEV Mix Shift %], 0 ) ) )
+
+Simulated BEV Units =
+[Simulated Deliveries] * [Simulated BEV Share %]
+
+Simulated Revenue (€B) =
+[Group Revenue (€B)] * ( 1 + SELECTEDVALUE ( 'Demand Forecast %'[Demand Forecast %], 0 ) )
+
+// 4. DYNAMIC STATUS BADGE TEXT (for KPI Card Subtitles)
+EBIT Guidance Status =
+VAR Margin = [Auto EBIT Margin %]
+RETURN
+    SWITCH (
+        TRUE (),
+        Margin < 0.05, "Below Corridor (Watch)",
+        Margin > 0.07, "Above Corridor (Outperform)",
+        "Within 5–7% Guidance"
+    )

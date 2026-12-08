@@ -1,0 +1,10 @@
+ModelID,ModelFamily,Flagship,Segment,BasePriceEUR,BaseMarginPct,PrimaryPlant,IsMDivision
+M01,"3 & 4 Series","BMW i4 M50 / M3","Sedan",56500,0.058,"Munich / San Luis Potosi",0
+M02,"X1 & X2","BMW iX1 xDrive30","X-Series SUV",47200,0.049,"Regensburg / Shenyang",0
+M03,"X3 & X4","BMW X3 M50 xDrive","X-Series SUV",61800,0.064,"Spartanburg / Rosslyn",0
+M04,"5 & 6 Series","BMW i5 M60 / M5 Touring","Sedan",69400,0.069,"Dingolfing / Shenyang",0
+M05,"X5 & X6","BMW X5 xDrive50e / X6 M","X-Series SUV",82500,0.082,"Spartanburg",0
+M06,"1 & 2 Series","BMW M2 / M135 xDrive","Compact",41800,0.041,"Leipzig / San Luis Potosi",0
+M07,"7, 8 Series & iX","BMW i7 M70 / iX M60","Luxury Class",108500,0.094,"Dingolfing",0
+M08,"BMW M GmbH","M5 / X3 M50 / M4 CS","M Performance",94200,0.106,"Munich / Dingolfing / Spartanburg",1
+M09,"MINI & Rolls-Royce","MINI Cooper SE / Spectre","Group Brands",48900,0.062,"Oxford / Goodwood",0

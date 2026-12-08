@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C12"/>
+      <stop offset="55%" stop-color="#0D121C"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="sidebarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1420"/>
+      <stop offset="100%" stop-color="#0A0E16"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151C2B"/>
+      <stop offset="100%" stop-color="#101521"/>
+    </linearGradient>
+    <linearGradient id="sapphireLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A0E3"/>
+      <stop offset="50%" stop-color="#1C69D4"/>
+      <stop offset="100%" stop-color="#E2231A"/>
+    </linearGradient>
+    <filter id="softGlow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Left Navigation Rail -->
+  <rect x="0" y="0" width="220" height="900" fill="url(#sidebarGrad)"/>
+  <line x1="220" y1="0" x2="220" y2="900" stroke="#1E283B" stroke-width="1.2"/>
+
+  <!-- BMW Roundel -->
+  <g transform="translate(82, 26)">
+    <circle cx="28" cy="28" r="27" fill="#0A0E16" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="28" cy="28" r="19" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+    <path d="M28 9A19 19 0 0 0 9 28H28V9Z" fill="#1C69D4"/>
+    <path d="M28 47A19 19 0 0 0 47 28H28V47Z" fill="#1C69D4"/>
+    <line x1="28" y1="9" x2="28" y2="47" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="9" y1="28" x2="47" y2="28" stroke="#CBD5E1" stroke-width="1.1"/>
+  </g>
+  <text x="110" y="106" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="2.2">BMW GROUP</text>
+  <text x="110" y="123" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#64748B" letter-spacing="1.6">EXECUTIVE SUITE</text>
+  <g transform="translate(88, 134)">
+    <polygon points="5,0 16,0 11,8 0,8" fill="#00A0E3"/>
+    <polygon points="19,0 30,0 25,8 14,8" fill="#1C69D4"/>
+    <polygon points="33,0 44,0 39,8 28,8" fill="#E2231A"/>
+  </g>
+  <line x1="24" y1="164" x2="196" y2="164" stroke="#1E283B" stroke-width="1"/>
+  <text x="26" y="190" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.5">NAVIGATION</text>
+
+  <!-- Header & Divider -->
+  <text x="246" y="38" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">BMW Group · Deep-Dive Intelligence</text>
+  <text x="246" y="57" font-family="Segoe UI, sans-serif" font-size="11" fill="#94A3B8">Interactive Cross-Filtered Analytics · FY 2024–2025</text>
+  <rect x="246" y="68" width="1330" height="2" rx="1" fill="url(#sapphireLine)" opacity="0.75"/>
+
+  <!-- Slicer Strip -->
+  <rect x="246" y="82" width="1330" height="46" rx="12" fill="#111724" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Top Row: 2 Wide Cards -->
+  <g filter="url(#softGlow)">
+    <rect x="246" y="144" width="820" height="352" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+    <rect x="1082" y="144" width="494" height="352" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Row: Full-Width Analytical Panel -->
+  <g filter="url(#softGlow)">
+    <rect x="246" y="512" width="1330" height="366" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+  </g>
+</svg>

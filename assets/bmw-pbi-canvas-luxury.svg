@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="darkCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B1F2A"/>
+      <stop offset="100%" stop-color="#11141B"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#14171F" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Architectural Canvas Background (#F4F3EF) -->
+  <rect width="1600" height="900" fill="#F4F3EF"/>
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1600" height="68" fill="#FAF9F6"/>
+  <line x1="0" y1="68" x2="1600" y2="68" stroke="#E5E3DC" stroke-width="1.5"/>
+
+  <!-- BMW Roundel Emblem -->
+  <g transform="translate(28, 15)">
+    <circle cx="19" cy="19" r="18" fill="#14171F" stroke="#D2D6DE" stroke-width="1.6"/>
+    <circle cx="19" cy="19" r="12.5" fill="#FFFFFF" stroke="#B8C0CC" stroke-width="1"/>
+    <path d="M19 6.5A12.5 12.5 0 0 0 6.5 19H19V6.5Z" fill="#1C69D4"/>
+    <path d="M19 31.5A12.5 12.5 0 0 0 31.5 19H19V31.5Z" fill="#1C69D4"/>
+    <line x1="19" y1="6.5" x2="19" y2="31.5" stroke="#D2D6DE" stroke-width="0.9"/>
+    <line x1="6.5" y1="19" x2="31.5" y2="19" stroke="#D2D6DE" stroke-width="0.9"/>
+  </g>
+
+  <!-- Header Title -->
+  <text x="80" y="34" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="700" fill="#14171F">BMW Group · Global Executive Analytics</text>
+  <text x="80" y="51" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" fill="#6E7480">Official Deliveries, Electrification (BEV) &amp; Profitability Suite · FY 2024–2025</text>
+
+  <!-- BMW M Tri-Color Micro Accent -->
+  <g transform="translate(465, 22)">
+    <polygon points="4,0 12,0 8,12 0,12" fill="#00A0E3"/>
+    <polygon points="15,0 23,0 19,12 11,12" fill="#1C69D4"/>
+    <polygon points="26,0 34,0 30,12 22,12" fill="#E2231A"/>
+  </g>
+
+  <!-- Filter & What-If Slicer Strip -->
+  <rect x="24" y="84" width="1552" height="54" rx="14" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+
+  <!-- ROW 1: Left Hero / Map Frame + Right 3x2 KPI Bento Cards -->
+  <!-- Top-Left Hero & Global Network Card -->
+  <rect x="24" y="154" width="610" height="352" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+
+  <!-- 3x2 KPI Bento Grid -->
+  <rect x="652" y="154" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+  <rect x="966" y="154" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+  <rect x="1280" y="154" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+
+  <rect x="652" y="338" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+  <rect x="966" y="338" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+  <rect x="1280" y="338" width="296" height="168" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+
+  <!-- ROW 2: Signature Dark Carbon Monthly Chart (Left) + Regional Mix (Mid) + Top Models (Right) -->
+  <rect x="24" y="524" width="664" height="352" rx="18" fill="url(#darkCard)" stroke="#262B38" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <rect x="706" y="524" width="388" height="352" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+  <rect x="1112" y="524" width="464" height="352" rx="18" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1" filter="url(#cardShadow)"/>
+</svg>

@@ -1,0 +1,9 @@
+RegionID,Region,Country,HubPlant,Latitude,Longitude
+R01,"Europe","Germany","Munich & Dingolfing",48.1351,11.582
+R02,"Europe","United Kingdom","Plant Oxford",51.752,-1.2577
+R03,"Europe","France & Rest of EU","Plant Leipzig",48.8566,2.3522
+R04,"China","China","Shenyang Tiexi & Dadong",41.8057,123.4315
+R05,"Americas","United States","Plant Spartanburg",34.9496,-81.932
+R06,"Americas","Mexico & Latin America","San Luis Potosi",22.1565,-100.9855
+R07,"Rest of World","South Korea & Japan","Munich Export",37.5665,126.978
+R08,"Rest of World","Middle East & South Africa","Plant Rosslyn",-25.6221,28.0972

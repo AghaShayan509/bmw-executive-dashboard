@@ -1,0 +1,445 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "BMW_Sales_Fact",
+        "columns": [
+          {
+            "name": "BatchID",
+            "dataType": "string",
+            "sourceColumn": "BatchID"
+          },
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "formatString": "yyyy-mm-dd",
+            "sourceColumn": "Date"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RegionID",
+            "dataType": "string",
+            "sourceColumn": "RegionID"
+          },
+          {
+            "name": "ModelID",
+            "dataType": "string",
+            "sourceColumn": "ModelID"
+          },
+          {
+            "name": "Deliveries",
+            "dataType": "int64",
+            "formatString": "#,0",
+            "sourceColumn": "Deliveries"
+          },
+          {
+            "name": "BEV_Units",
+            "dataType": "int64",
+            "formatString": "#,0",
+            "sourceColumn": "BEV_Units"
+          },
+          {
+            "name": "PHEV_Units",
+            "dataType": "int64",
+            "formatString": "#,0",
+            "sourceColumn": "PHEV_Units"
+          },
+          {
+            "name": "ICE_Units",
+            "dataType": "int64",
+            "formatString": "#,0",
+            "sourceColumn": "ICE_Units"
+          },
+          {
+            "name": "Revenue_EUR",
+            "dataType": "int64",
+            "formatString": "€#,0",
+            "sourceColumn": "Revenue_EUR"
+          },
+          {
+            "name": "EBIT_Profit_EUR",
+            "dataType": "int64",
+            "formatString": "€#,0",
+            "sourceColumn": "EBIT_Profit_EUR"
+          },
+          {
+            "name": "OnTimeDeliveryRate",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "sourceColumn": "OnTimeDeliveryRate"
+          },
+          {
+            "name": "PaymentMode",
+            "dataType": "string",
+            "sourceColumn": "PaymentMode"
+          },
+          {
+            "name": "ShipmentMode",
+            "dataType": "string",
+            "sourceColumn": "ShipmentMode"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "BMW_Sales_Fact",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\123\\\\.gemini\\\\antigravity\\\\scratch\\\\bmw-powerbi-dashboard\\\\data\\\\BMW_Sales_Fact.csv\"),[Delimiter=\",\", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"BatchID\", type text}, {\"Date\", type date}, {\"Year\", Int64.Type}, {\"RegionID\", type text}, {\"ModelID\", type text}, {\"Deliveries\", Int64.Type}, {\"BEV_Units\", Int64.Type}, {\"PHEV_Units\", Int64.Type}, {\"ICE_Units\", Int64.Type}, {\"Revenue_EUR\", Int64.Type}, {\"EBIT_Profit_EUR\", Int64.Type}, {\"OnTimeDeliveryRate\", type number}, {\"PaymentMode\", type text}, {\"ShipmentMode\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMW_Models_Dim",
+        "columns": [
+          {
+            "name": "ModelID",
+            "dataType": "string",
+            "sourceColumn": "ModelID",
+            "isKey": true
+          },
+          {
+            "name": "ModelFamily",
+            "dataType": "string",
+            "sourceColumn": "ModelFamily"
+          },
+          {
+            "name": "Flagship",
+            "dataType": "string",
+            "sourceColumn": "Flagship"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "sourceColumn": "Segment"
+          },
+          {
+            "name": "BasePriceEUR",
+            "dataType": "int64",
+            "formatString": "€#,0",
+            "sourceColumn": "BasePriceEUR"
+          },
+          {
+            "name": "BaseMarginPct",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "sourceColumn": "BaseMarginPct"
+          },
+          {
+            "name": "PrimaryPlant",
+            "dataType": "string",
+            "sourceColumn": "PrimaryPlant"
+          },
+          {
+            "name": "IsMDivision",
+            "dataType": "int64",
+            "sourceColumn": "IsMDivision",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "BMW_Models_Dim",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\123\\\\.gemini\\\\antigravity\\\\scratch\\\\bmw-powerbi-dashboard\\\\data\\\\BMW_Models_Dim.csv\"),[Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"ModelID\", type text}, {\"ModelFamily\", type text}, {\"Flagship\", type text}, {\"Segment\", type text}, {\"BasePriceEUR\", Int64.Type}, {\"BaseMarginPct\", type number}, {\"PrimaryPlant\", type text}, {\"IsMDivision\", Int64.Type}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMW_Regions_Dim",
+        "columns": [
+          {
+            "name": "RegionID",
+            "dataType": "string",
+            "sourceColumn": "RegionID",
+            "isKey": true
+          },
+          {
+            "name": "Region",
+            "dataType": "string",
+            "sourceColumn": "Region"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "dataCategory": "Country"
+          },
+          {
+            "name": "HubPlant",
+            "dataType": "string",
+            "sourceColumn": "HubPlant"
+          },
+          {
+            "name": "Latitude",
+            "dataType": "double",
+            "sourceColumn": "Latitude",
+            "dataCategory": "Latitude",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Longitude",
+            "dataType": "double",
+            "sourceColumn": "Longitude",
+            "dataCategory": "Longitude",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "BMW_Regions_Dim",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\123\\\\.gemini\\\\antigravity\\\\scratch\\\\bmw-powerbi-dashboard\\\\data\\\\BMW_Regions_Dim.csv\"),[Delimiter=\",\", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"RegionID\", type text}, {\"Region\", type text}, {\"Country\", type text}, {\"HubPlant\", type text}, {\"Latitude\", type number}, {\"Longitude\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "BMW_Calendar_Dim",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "isKey": true,
+            "formatString": "yyyy-mm-dd",
+            "sourceColumn": "Date"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter"
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "sortByColumn": "MonthNum"
+          },
+          {
+            "name": "MonthNum",
+            "dataType": "int64",
+            "sourceColumn": "MonthNum",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearMonth",
+            "dataType": "string",
+            "sourceColumn": "YearMonth"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "BMW_Calendar_Dim",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\\\Users\\\\123\\\\.gemini\\\\antigravity\\\\scratch\\\\bmw-powerbi-dashboard\\\\data\\\\BMW_Calendar_Dim.csv\"),[Delimiter=\",\", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Date\", type date}, {\"Year\", Int64.Type}, {\"Quarter\", type text}, {\"Month\", type text}, {\"MonthNum\", Int64.Type}, {\"YearMonth\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Placeholder",
+            "dataType": "int64",
+            "isHidden": true,
+            "sourceColumn": "Placeholder"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Deliveries",
+            "expression": "SUM(BMW_Sales_Fact[Deliveries])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total BEV Units",
+            "expression": "SUM(BMW_Sales_Fact[BEV_Units])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total PHEV Units",
+            "expression": "SUM(BMW_Sales_Fact[PHEV_Units])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Total ICE Units",
+            "expression": "SUM(BMW_Sales_Fact[ICE_Units])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "BEV Share %",
+            "expression": "DIVIDE([Total BEV Units], [Total Deliveries], 0)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Electrified (xEV) Share %",
+            "expression": "DIVIDE([Total BEV Units] + [Total PHEV Units], [Total Deliveries], 0)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Group Revenue (€)",
+            "expression": "SUM(BMW_Sales_Fact[Revenue_EUR])",
+            "formatString": "€#,0"
+          },
+          {
+            "name": "Group Revenue (€B)",
+            "expression": "DIVIDE([Group Revenue (€)], 1000000000, 0)",
+            "formatString": "€#,0.0\"B\""
+          },
+          {
+            "name": "Automotive EBIT (€)",
+            "expression": "SUM(BMW_Sales_Fact[EBIT_Profit_EUR])",
+            "formatString": "€#,0"
+          },
+          {
+            "name": "Automotive EBIT (€B)",
+            "expression": "DIVIDE([Automotive EBIT (€)], 1000000000, 0)",
+            "formatString": "€#,0.00\"B\""
+          },
+          {
+            "name": "Auto EBIT Margin %",
+            "expression": "DIVIDE([Automotive EBIT (€)], [Group Revenue (€)], 0)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "BMW M Deliveries",
+            "expression": "CALCULATE([Total Deliveries], BMW_Models_Dim[IsMDivision] = 1)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Avg On-Time Delivery %",
+            "expression": "AVERAGE(BMW_Sales_Fact[OnTimeDeliveryRate])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "On-Time Target",
+            "expression": "0.95",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Sub Deliveries",
+            "expression": "\"▲ \" & FORMAT([Electrified (xEV) Share %], \"0.0%\") & \" Electrified · 140+ Markets\""
+          },
+          {
+            "name": "Sub Revenue",
+            "expression": "\"Avg €\" & FORMAT(DIVIDE([Group Revenue (€)], [Total Deliveries], 0) / 1000, \"0.0\") & \"K / Unit\""
+          },
+          {
+            "name": "Sub EBIT",
+            "expression": "\"EBIT \" & FORMAT([Automotive EBIT (€B)], \"€0.00B\") & \" · Guidance 5–7%\""
+          },
+          {
+            "name": "Sub BEV",
+            "expression": "FORMAT([Total BEV Units] / 1000, \"#,0.0K\") & \" Zero-Emission Units\""
+          },
+          {
+            "name": "Sub M Div",
+            "expression": "\"14th Consecutive All-Time Record\""
+          },
+          {
+            "name": "SVG BEV Progress",
+            "expression": "VAR _Pct = COALESCE([BEV Share %], 0)\nVAR _Clamped = MIN(MAX(_Pct, 0), 1)\nVAR _BarW = ROUND(_Clamped * 96, 0)\nVAR _Color = IF(_Clamped >= 0.25, \"%2300A0E3\", IF(_Clamped >= 0.15, \"%231C69D4\", \"%2364748B\"))\nRETURN \"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='152' height='22'>\" &\n  \"<rect x='0' y='6' width='96' height='10' rx='5' fill='%231E293B'/>\" &\n  \"<rect x='0' y='6' width='\" & _BarW & \"' height='10' rx='5' fill='\" & _Color & \"'/>\" &\n  \"<text x='104' y='15' font-family='Segoe UI,sans-serif' font-size='11' font-weight='600' fill='%23E2E8F0'>\" & FORMAT(_Pct, \"0.0%\") & \"</text>\" &\n  \"</svg>\"",
+            "dataCategory": "ImageUrl"
+          },
+          {
+            "name": "SVG Margin Badge",
+            "expression": "VAR _M = COALESCE([Auto EBIT Margin %], 0)\nVAR _Bg = IF(_M >= 0.08, \"%23064E3B\", IF(_M >= 0.055, \"%23172554\", \"%23451A03\"))\nVAR _Fg = IF(_M >= 0.08, \"%2334D399\", IF(_M >= 0.055, \"%2338BDF8\", \"%23FBBF24\"))\nVAR _Lbl = IF(_M >= 0.08, \"ELITE\", IF(_M >= 0.055, \"STRONG\", \"WATCH\"))\nRETURN \"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='118' height='22'>\" &\n  \"<rect x='0' y='1' width='116' height='20' rx='10' fill='\" & _Bg & \"' stroke='\" & _Fg & \"' stroke-width='0.8'/>\" &\n  \"<text x='58' y='15' text-anchor='middle' font-family='Segoe UI,sans-serif' font-size='10.5' font-weight='700' fill='\" & _Fg & \"'>\" & FORMAT(_M, \"0.0%\") & \" - \" & _Lbl & \"</text>\" &\n  \"</svg>\"",
+            "dataCategory": "ImageUrl"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Table.FromRows({{1}}, {\"Placeholder\"}),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(Source,{{\"Placeholder\", Int64.Type}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "Sales_Calendar",
+        "fromTable": "BMW_Sales_Fact",
+        "fromColumn": "Date",
+        "toTable": "BMW_Calendar_Dim",
+        "toColumn": "Date"
+      },
+      {
+        "name": "Sales_Models",
+        "fromTable": "BMW_Sales_Fact",
+        "fromColumn": "ModelID",
+        "toTable": "BMW_Models_Dim",
+        "toColumn": "ModelID"
+      },
+      {
+        "name": "Sales_Regions",
+        "fromTable": "BMW_Sales_Fact",
+        "fromColumn": "RegionID",
+        "toTable": "BMW_Regions_Dim",
+        "toColumn": "RegionID"
+      }
+    ]
+  }
+}

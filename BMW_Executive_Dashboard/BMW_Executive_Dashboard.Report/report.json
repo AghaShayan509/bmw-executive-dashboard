@@ -1,0 +1,572 @@
+{
+  "config": "{\"version\":\"5.55\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU06\",\"version\":\"5.55\",\"type\":2},\"customTheme\":{\"name\":\"BMW_Executive_Dark_Theme.json\",\"version\":\"5.55\",\"type\":1}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "BMW_Executive_Dark_Theme.json",
+            "path": "BMW_Executive_Dark_Theme.json",
+            "type": 201
+          },
+          {
+            "name": "bg-exec.svg",
+            "path": "bg-exec.svg",
+            "type": 100
+          },
+          {
+            "name": "bg-models.svg",
+            "path": "bg-models.svg",
+            "type": 100
+          },
+          {
+            "name": "bg-regional.svg",
+            "path": "bg-regional.svg",
+            "type": 100
+          },
+          {
+            "name": "bg-finance.svg",
+            "path": "bg-finance.svg",
+            "type": 100
+          },
+          {
+            "name": "bmw-dark-hero.jpg",
+            "path": "bmw-dark-hero.jpg",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "PageExec",
+      "displayName": "Executive Overview",
+      "ordinal": 0,
+      "displayOption": 1,
+      "width": 1600,
+      "height": 900,
+      "filters": "[]",
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'bg-exec.svg'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"bg-exec.svg\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}",
+      "visualContainers": [
+        {
+          "x": 18,
+          "y": 206,
+          "z": 4000,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageExec_PageExec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":206,\"z\":4000,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 260,
+          "z": 4001,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageExec_PageModels\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":260,\"z\":4001,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageModels'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 314,
+          "z": 4002,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageExec_PageRegional\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":314,\"z\":4002,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageRegional'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 368,
+          "z": 4003,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageExec_PageFinance\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":368,\"z\":4003,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageFinance'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 86,
+          "z": 2500,
+          "width": 175,
+          "height": 38,
+          "config": "{\"name\":\"p1_slicer_yr\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":86,\"z\":2500,\"width\":175,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Calendar_Dim.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Year\"},\"Name\":\"BMW_Calendar_Dim.Year\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 442,
+          "y": 86,
+          "z": 2500,
+          "width": 625,
+          "height": 38,
+          "config": "{\"name\":\"p1_slicer_seg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":442,\"y\":86,\"z\":2500,\"width\":625,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Models_Dim.Segment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1078,
+          "y": 86,
+          "z": 2500,
+          "width": 488,
+          "height": 38,
+          "config": "{\"name\":\"p1_slicer_reg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1078,\"y\":86,\"z\":2500,\"width\":488,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Regions_Dim.Region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 174,
+          "z": 1000,
+          "width": 234,
+          "height": 52,
+          "config": "{\"name\":\"p1_k1_val\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":174,\"z\":1000,\"width\":234,\"height\":52}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 224,
+          "z": 1001,
+          "width": 234,
+          "height": 30,
+          "config": "{\"name\":\"p1_k1_sub\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":224,\"z\":1001,\"width\":234,\"height\":30}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Sub Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sub Deliveries\"},\"Name\":\"_Measures.Sub Deliveries\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9.5D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#34D399'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 525,
+          "y": 174,
+          "z": 1000,
+          "width": 234,
+          "height": 52,
+          "config": "{\"name\":\"p1_k2_val\",\"layouts\":[{\"id\":0,\"position\":{\"x\":525,\"y\":174,\"z\":1000,\"width\":234,\"height\":52}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Group Revenue (€B)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Group Revenue (€B)\"},\"Name\":\"_Measures.Group Revenue (€B)\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 525,
+          "y": 224,
+          "z": 1001,
+          "width": 234,
+          "height": 30,
+          "config": "{\"name\":\"p1_k2_sub\",\"layouts\":[{\"id\":0,\"position\":{\"x\":525,\"y\":224,\"z\":1001,\"width\":234,\"height\":30}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Sub Revenue\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sub Revenue\"},\"Name\":\"_Measures.Sub Revenue\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9.5D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#38BDF8'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 794,
+          "y": 174,
+          "z": 1000,
+          "width": 234,
+          "height": 52,
+          "config": "{\"name\":\"p1_k3_val\",\"layouts\":[{\"id\":0,\"position\":{\"x\":794,\"y\":174,\"z\":1000,\"width\":234,\"height\":52}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Auto EBIT Margin %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Auto EBIT Margin %\"},\"Name\":\"_Measures.Auto EBIT Margin %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 794,
+          "y": 224,
+          "z": 1001,
+          "width": 234,
+          "height": 30,
+          "config": "{\"name\":\"p1_k3_sub\",\"layouts\":[{\"id\":0,\"position\":{\"x\":794,\"y\":224,\"z\":1001,\"width\":234,\"height\":30}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Sub EBIT\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sub EBIT\"},\"Name\":\"_Measures.Sub EBIT\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9.5D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#34D399'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1063,
+          "y": 174,
+          "z": 1000,
+          "width": 234,
+          "height": 52,
+          "config": "{\"name\":\"p1_k4_val\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1063,\"y\":174,\"z\":1000,\"width\":234,\"height\":52}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.BEV Share %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"BEV Share %\"},\"Name\":\"_Measures.BEV Share %\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1063,
+          "y": 224,
+          "z": 1001,
+          "width": 234,
+          "height": 30,
+          "config": "{\"name\":\"p1_k4_sub\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1063,\"y\":224,\"z\":1001,\"width\":234,\"height\":30}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Sub BEV\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sub BEV\"},\"Name\":\"_Measures.Sub BEV\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9.5D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#00A0E3'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1332,
+          "y": 174,
+          "z": 1000,
+          "width": 234,
+          "height": 52,
+          "config": "{\"name\":\"p1_k5_val\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1332,\"y\":174,\"z\":1000,\"width\":234,\"height\":52}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.BMW M Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"BMW M Deliveries\"},\"Name\":\"_Measures.BMW M Deliveries\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"24D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1332,
+          "y": 224,
+          "z": 1001,
+          "width": 234,
+          "height": 30,
+          "config": "{\"name\":\"p1_k5_sub\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1332,\"y\":224,\"z\":1001,\"width\":234,\"height\":30}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Measures.Sub M Div\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Sub M Div\"},\"Name\":\"_Measures.Sub M Div\"}]},\"objects\":{\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"9.5D\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#F87171'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 284,
+          "z": 900,
+          "width": 420,
+          "height": 264,
+          "config": "{\"name\":\"p1_hero\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":284,\"z\":900,\"width\":420,\"height\":264}}],\"singleVisual\":{\"visualType\":\"image\",\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"bmw-dark-hero.jpg\"}}}}}],\"imageScaling\":[{\"properties\":{\"imageScalingType\":{\"expr\":{\"Literal\":{\"Value\":\"'Fill'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'BMW M4 & i4 · Flagship Performance Line'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 714,
+          "y": 284,
+          "z": 1000,
+          "width": 546,
+          "height": 264,
+          "config": "{\"name\":\"p1_monthly\",\"layouts\":[{\"id\":0,\"position\":{\"x\":714,\"y\":284,\"z\":1000,\"width\":546,\"height\":264}}],\"singleVisual\":{\"visualType\":\"lineStackedColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Calendar_Dim.Month\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total BEV Units\"},{\"queryRef\":\"_Measures.Total PHEV Units\"}],\"Y2\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Month\"},\"Name\":\"BMW_Calendar_Dim.Month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total BEV Units\"},\"Name\":\"_Measures.Total BEV Units\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total PHEV Units\"},\"Name\":\"_Measures.Total PHEV Units\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Monthly Electrified vs. Total Deliveries'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1298,
+          "y": 284,
+          "z": 1000,
+          "width": 268,
+          "height": 264,
+          "config": "{\"name\":\"p1_gauge\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1298,\"y\":284,\"z\":1000,\"width\":268,\"height\":264}}],\"singleVisual\":{\"visualType\":\"gauge\",\"projections\":{\"Y\":[{\"queryRef\":\"_Measures.Avg On-Time Delivery %\"}],\"TargetValue\":[{\"queryRef\":\"_Measures.On-Time Target\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Avg On-Time Delivery %\"},\"Name\":\"_Measures.Avg On-Time Delivery %\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"On-Time Target\"},\"Name\":\"_Measures.On-Time Target\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'On-Time Delivery Index (95% Goal)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 584,
+          "z": 1000,
+          "width": 460,
+          "height": 284,
+          "config": "{\"name\":\"p1_models\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":584,\"z\":1000,\"width\":460,\"height\":284}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Models_Dim.ModelFamily\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"ModelFamily\"},\"Name\":\"BMW_Models_Dim.ModelFamily\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top Performing BMW Series'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 752,
+          "y": 584,
+          "z": 1000,
+          "width": 390,
+          "height": 284,
+          "config": "{\"name\":\"p1_regions\",\"layouts\":[{\"id\":0,\"position\":{\"x\":752,\"y\":584,\"z\":1000,\"width\":390,\"height\":284}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Regions_Dim.Region\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Deliveries\"},{\"queryRef\":\"_Measures.Total BEV Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total BEV Units\"},\"Name\":\"_Measures.Total BEV Units\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Regional Volume vs. BEV'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1178,
+          "y": 584,
+          "z": 1000,
+          "width": 388,
+          "height": 284,
+          "config": "{\"name\":\"p1_payment\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1178,\"y\":584,\"z\":1000,\"width\":388,\"height\":284}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Sales_Fact.PaymentMode\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"BMW_Sales_Fact\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"PaymentMode\"},\"Name\":\"BMW_Sales_Fact.PaymentMode\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Financing & Payment Mode Mix'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "PageModels",
+      "displayName": "Model Lineup",
+      "ordinal": 1,
+      "displayOption": 1,
+      "width": 1600,
+      "height": 900,
+      "filters": "[]",
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'bg-models.svg'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"bg-models.svg\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}",
+      "visualContainers": [
+        {
+          "x": 18,
+          "y": 206,
+          "z": 4000,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageModels_PageExec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":206,\"z\":4000,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 260,
+          "z": 4001,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageModels_PageModels\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":260,\"z\":4001,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageModels'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 314,
+          "z": 4002,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageModels_PageRegional\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":314,\"z\":4002,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageRegional'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 368,
+          "z": 4003,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageModels_PageFinance\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":368,\"z\":4003,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageFinance'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 86,
+          "z": 2500,
+          "width": 175,
+          "height": 38,
+          "config": "{\"name\":\"p2_slicer_yr\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":86,\"z\":2500,\"width\":175,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Calendar_Dim.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Year\"},\"Name\":\"BMW_Calendar_Dim.Year\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 442,
+          "y": 86,
+          "z": 2500,
+          "width": 625,
+          "height": 38,
+          "config": "{\"name\":\"p2_slicer_seg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":442,\"y\":86,\"z\":2500,\"width\":625,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Models_Dim.Segment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1078,
+          "y": 86,
+          "z": 2500,
+          "width": 488,
+          "height": 38,
+          "config": "{\"name\":\"p2_slicer_reg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1078,\"y\":86,\"z\":2500,\"width\":488,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Regions_Dim.Region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 156,
+          "z": 1000,
+          "width": 796,
+          "height": 328,
+          "config": "{\"name\":\"p2_model_combo\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":156,\"z\":1000,\"width\":796,\"height\":328}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Models_Dim.ModelFamily\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Deliveries\"}],\"Y2\":[{\"queryRef\":\"_Measures.Auto EBIT Margin %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"ModelFamily\"},\"Name\":\"BMW_Models_Dim.ModelFamily\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Auto EBIT Margin %\"},\"Name\":\"_Measures.Auto EBIT Margin %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Series Volume vs. Automotive EBIT Margin %'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1094,
+          "y": 156,
+          "z": 1000,
+          "width": 470,
+          "height": 328,
+          "config": "{\"name\":\"p2_seg_donut\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1094,\"y\":156,\"z\":1000,\"width\":470,\"height\":328}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Models_Dim.Segment\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Group Revenue (€B)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Group Revenue (€B)\"},\"Name\":\"_Measures.Group Revenue (€B)\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Revenue Share by Vehicle Segment'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 524,
+          "z": 1000,
+          "width": 1306,
+          "height": 342,
+          "config": "{\"name\":\"p2_model_table\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":524,\"z\":1000,\"width\":1306,\"height\":342}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Models_Dim.ModelFamily\"},{\"queryRef\":\"BMW_Models_Dim.Flagship\"},{\"queryRef\":\"BMW_Models_Dim.Segment\"},{\"queryRef\":\"_Measures.Total Deliveries\"},{\"queryRef\":\"_Measures.SVG BEV Progress\"},{\"queryRef\":\"_Measures.Group Revenue (€B)\"},{\"queryRef\":\"_Measures.SVG Margin Badge\"},{\"queryRef\":\"BMW_Models_Dim.PrimaryPlant\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"ModelFamily\"},\"Name\":\"BMW_Models_Dim.ModelFamily\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Flagship\"},\"Name\":\"BMW_Models_Dim.Flagship\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"SVG BEV Progress\"},\"Name\":\"_Measures.SVG BEV Progress\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Group Revenue (€B)\"},\"Name\":\"_Measures.Group Revenue (€B)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"SVG Margin Badge\"},\"Name\":\"_Measures.SVG Margin Badge\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"PrimaryPlant\"},\"Name\":\"BMW_Models_Dim.PrimaryPlant\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Executive Model Family Matrix (Live SVG BEV Progress & EBIT Tier)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "PageRegional",
+      "displayName": "Regional & Plants",
+      "ordinal": 2,
+      "displayOption": 1,
+      "width": 1600,
+      "height": 900,
+      "filters": "[]",
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'bg-regional.svg'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"bg-regional.svg\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}",
+      "visualContainers": [
+        {
+          "x": 18,
+          "y": 206,
+          "z": 4000,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageRegional_PageExec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":206,\"z\":4000,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 260,
+          "z": 4001,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageRegional_PageModels\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":260,\"z\":4001,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageModels'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 314,
+          "z": 4002,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageRegional_PageRegional\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":314,\"z\":4002,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageRegional'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 368,
+          "z": 4003,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageRegional_PageFinance\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":368,\"z\":4003,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageFinance'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 86,
+          "z": 2500,
+          "width": 175,
+          "height": 38,
+          "config": "{\"name\":\"p3_slicer_yr\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":86,\"z\":2500,\"width\":175,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Calendar_Dim.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Year\"},\"Name\":\"BMW_Calendar_Dim.Year\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 442,
+          "y": 86,
+          "z": 2500,
+          "width": 625,
+          "height": 38,
+          "config": "{\"name\":\"p3_slicer_seg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":442,\"y\":86,\"z\":2500,\"width\":625,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Models_Dim.Segment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1078,
+          "y": 86,
+          "z": 2500,
+          "width": 488,
+          "height": 38,
+          "config": "{\"name\":\"p3_slicer_reg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1078,\"y\":86,\"z\":2500,\"width\":488,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Regions_Dim.Region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 156,
+          "z": 1000,
+          "width": 796,
+          "height": 328,
+          "config": "{\"name\":\"p3_map\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":156,\"z\":1000,\"width\":796,\"height\":328}}],\"singleVisual\":{\"visualType\":\"map\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Regions_Dim.Country\",\"active\":true}],\"Y\":[{\"queryRef\":\"Avg(BMW_Regions_Dim.Latitude)\"}],\"X\":[{\"queryRef\":\"Avg(BMW_Regions_Dim.Longitude)\"}],\"Size\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Country\"},\"Name\":\"BMW_Regions_Dim.Country\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Latitude\"}},\"Function\":1},\"Name\":\"Avg(BMW_Regions_Dim.Latitude)\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Longitude\"}},\"Function\":1},\"Name\":\"Avg(BMW_Regions_Dim.Longitude)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}]},\"objects\":{\"mapStyles\":[{\"properties\":{\"mapTheme\":{\"expr\":{\"Literal\":{\"Value\":\"'dark'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Global BMW Sales & Plant Footprint Map'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1094,
+          "y": 156,
+          "z": 1000,
+          "width": 470,
+          "height": 328,
+          "config": "{\"name\":\"p3_shipment\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1094,\"y\":156,\"z\":1000,\"width\":470,\"height\":328}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Sales_Fact.ShipmentMode\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total Deliveries\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"BMW_Sales_Fact\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"ShipmentMode\"},\"Name\":\"BMW_Sales_Fact.ShipmentMode\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"}]},\"objects\":{\"legend\":[{\"properties\":{\"position\":{\"expr\":{\"Literal\":{\"Value\":\"'Bottom'\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Global Logistics & Shipment Mode Mix'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 524,
+          "z": 1000,
+          "width": 1306,
+          "height": 342,
+          "config": "{\"name\":\"p3_hub_table\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":524,\"z\":1000,\"width\":1306,\"height\":342}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Regions_Dim.HubPlant\"},{\"queryRef\":\"BMW_Regions_Dim.Country\"},{\"queryRef\":\"BMW_Regions_Dim.Region\"},{\"queryRef\":\"_Measures.Total Deliveries\"},{\"queryRef\":\"_Measures.SVG BEV Progress\"},{\"queryRef\":\"_Measures.Group Revenue (€B)\"},{\"queryRef\":\"_Measures.SVG Margin Badge\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"HubPlant\"},\"Name\":\"BMW_Regions_Dim.HubPlant\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Country\"},\"Name\":\"BMW_Regions_Dim.Country\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"},\"Name\":\"_Measures.Total Deliveries\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"SVG BEV Progress\"},\"Name\":\"_Measures.SVG BEV Progress\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Group Revenue (€B)\"},\"Name\":\"_Measures.Group Revenue (€B)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"SVG Margin Badge\"},\"Name\":\"_Measures.SVG Margin Badge\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total Deliveries\"}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Global BMW Manufacturing Hubs & Profitability Telemetry'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "PageFinance",
+      "displayName": "Finance & EV",
+      "ordinal": 3,
+      "displayOption": 1,
+      "width": 1600,
+      "height": 900,
+      "filters": "[]",
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'bg-finance.svg'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"bg-finance.svg\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}",
+      "visualContainers": [
+        {
+          "x": 18,
+          "y": 206,
+          "z": 4000,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageFinance_PageExec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":206,\"z\":4000,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageExec'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 260,
+          "z": 4001,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageFinance_PageModels\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":260,\"z\":4001,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageModels'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 314,
+          "z": 4002,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageFinance_PageRegional\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":314,\"z\":4002,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageRegional'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 18,
+          "y": 368,
+          "z": 4003,
+          "width": 184,
+          "height": 44,
+          "config": "{\"name\":\"nav_PageFinance_PageFinance\",\"layouts\":[{\"id\":0,\"position\":{\"x\":18,\"y\":368,\"z\":4003,\"width\":184,\"height\":44}}],\"singleVisual\":{\"visualType\":\"actionButton\",\"objects\":{\"icon\":[{\"properties\":{\"shapeType\":{\"expr\":{\"Literal\":{\"Value\":\"'blank'\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"fill\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'PageNavigation'\"}}},\"navigationSection\":{\"expr\":{\"Literal\":{\"Value\":\"'PageFinance'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 256,
+          "y": 86,
+          "z": 2500,
+          "width": 175,
+          "height": 38,
+          "config": "{\"name\":\"p4_slicer_yr\",\"layouts\":[{\"id\":0,\"position\":{\"x\":256,\"y\":86,\"z\":2500,\"width\":175,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Calendar_Dim.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Year\"},\"Name\":\"BMW_Calendar_Dim.Year\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 442,
+          "y": 86,
+          "z": 2500,
+          "width": 625,
+          "height": 38,
+          "config": "{\"name\":\"p4_slicer_seg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":442,\"y\":86,\"z\":2500,\"width\":625,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Models_Dim.Segment\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Segment\"},\"Name\":\"BMW_Models_Dim.Segment\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1078,
+          "y": 86,
+          "z": 2500,
+          "width": 488,
+          "height": 38,
+          "config": "{\"name\":\"p4_slicer_reg\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1078,\"y\":86,\"z\":2500,\"width\":488,\"height\":38}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"BMW_Regions_Dim.Region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t\",\"Entity\":\"BMW_Regions_Dim\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t\"}},\"Property\":\"Region\"},\"Name\":\"BMW_Regions_Dim.Region\"}]},\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Basic'\"}}}}}],\"general\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 156,
+          "z": 1000,
+          "width": 796,
+          "height": 328,
+          "config": "{\"name\":\"p4_quarterly\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":156,\"z\":1000,\"width\":796,\"height\":328}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Calendar_Dim.Quarter\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Group Revenue (€B)\"}],\"Y2\":[{\"queryRef\":\"_Measures.Auto EBIT Margin %\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Quarter\"},\"Name\":\"BMW_Calendar_Dim.Quarter\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Group Revenue (€B)\"},\"Name\":\"_Measures.Group Revenue (€B)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Auto EBIT Margin %\"},\"Name\":\"_Measures.Auto EBIT Margin %\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Quarterly Revenue (€B) & EBIT Margin Trajectory'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1094,
+          "y": 156,
+          "z": 1000,
+          "width": 470,
+          "height": 328,
+          "config": "{\"name\":\"p4_treemap\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1094,\"y\":156,\"z\":1000,\"width\":470,\"height\":328}}],\"singleVisual\":{\"visualType\":\"treemap\",\"projections\":{\"Group\":[{\"queryRef\":\"BMW_Models_Dim.ModelFamily\",\"active\":true}],\"Values\":[{\"queryRef\":\"_Measures.Automotive EBIT (€B)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"BMW_Models_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"ModelFamily\"},\"Name\":\"BMW_Models_Dim.ModelFamily\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Automotive EBIT (€B)\"},\"Name\":\"_Measures.Automotive EBIT (€B)\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'EBIT Profit Contribution by Series (€B)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 258,
+          "y": 524,
+          "z": 1000,
+          "width": 1306,
+          "height": 342,
+          "config": "{\"name\":\"p4_ev_area\",\"layouts\":[{\"id\":0,\"position\":{\"x\":258,\"y\":524,\"z\":1000,\"width\":1306,\"height\":342}}],\"singleVisual\":{\"visualType\":\"stackedAreaChart\",\"projections\":{\"Category\":[{\"queryRef\":\"BMW_Calendar_Dim.Month\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Measures.Total BEV Units\"},{\"queryRef\":\"_Measures.Total PHEV Units\"},{\"queryRef\":\"_Measures.Total ICE Units\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"BMW_Calendar_Dim\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"_Measures\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Month\"},\"Name\":\"BMW_Calendar_Dim.Month\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total BEV Units\"},\"Name\":\"_Measures.Total BEV Units\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total PHEV Units\"},\"Name\":\"_Measures.Total PHEV Units\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"Total ICE Units\"},\"Name\":\"_Measures.Total ICE Units\"}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Powertrain Transition Curve (BEV · PHEV · ICE)'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

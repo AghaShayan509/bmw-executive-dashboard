@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B11"/>
+      <stop offset="55%" stop-color="#0D121D"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="sidebarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1522"/>
+      <stop offset="100%" stop-color="#090D15"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151D2D"/>
+      <stop offset="100%" stop-color="#101622"/>
+    </linearGradient>
+    <linearGradient id="activeNav" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1C69D4"/>
+      <stop offset="100%" stop-color="#144EA3"/>
+    </linearGradient>
+    <linearGradient id="sapphireLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A0E3"/>
+      <stop offset="50%" stop-color="#1C69D4"/>
+      <stop offset="100%" stop-color="#E2231A"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="62%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#1C69D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1C69D4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#topGlow)"/>
+
+  <!-- Left Executive Navigation Rail -->
+  <rect x="0" y="0" width="220" height="900" fill="url(#sidebarGrad)"/>
+  <line x1="220" y1="0" x2="220" y2="900" stroke="#1E283B" stroke-width="1.2"/>
+
+  <!-- BMW Roundel -->
+  <g transform="translate(82, 26)">
+    <circle cx="28" cy="28" r="27" fill="#0A0E16" stroke="#CBD5E1" stroke-width="2"/>
+    <circle cx="28" cy="28" r="19" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+    <path d="M28 9A19 19 0 0 0 9 28H28V9Z" fill="#1C69D4"/>
+    <path d="M28 47A19 19 0 0 0 47 28H28V47Z" fill="#1C69D4"/>
+    <line x1="28" y1="9" x2="28" y2="47" stroke="#CBD5E1" stroke-width="1.1"/>
+    <line x1="9" y1="28" x2="47" y2="28" stroke="#CBD5E1" stroke-width="1.1"/>
+  </g>
+  <text x="110" y="106" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="2.2">BMW GROUP</text>
+  <text x="110" y="123" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#64748B" letter-spacing="1.6">EXECUTIVE SUITE</text>
+  <g transform="translate(88, 134)">
+    <polygon points="5,0 16,0 11,8 0,8" fill="#00A0E3"/>
+    <polygon points="19,0 30,0 25,8 14,8" fill="#1C69D4"/>
+    <polygon points="33,0 44,0 39,8 28,8" fill="#E2231A"/>
+  </g>
+  <line x1="24" y1="164" x2="196" y2="164" stroke="#1E283B" stroke-width="1"/>
+  <text x="26" y="190" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="1.5">NAVIGATION</text>
+
+  
+      <rect x="18" y="206" width="184" height="44" rx="11" fill="url(#activeNav)" stroke="#38BDF8" stroke-width="1.2"/>
+      <rect x="18" y="215" width="3.5" height="26" rx="1.75" fill="#38BDF8"/>
+      <g transform="translate(34, 221)"><rect x="0" y="0" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="8" y="0" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="0" y="8" width="6" height="6" rx="1.5" fill="#FFFFFF"/><rect x="8" y="8" width="6" height="6" rx="1.5" fill="#FFFFFF"/></g>
+      <text x="58" y="232" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Executive Overview</text>
+    
+
+      <rect x="18" y="260" width="184" height="44" rx="11" fill="#111724" stroke="#1E293B" stroke-width="0.9"/>
+      
+      <g transform="translate(34, 275)"><path d="M1 10 L3 5 L11 5 L13 10 Z" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linejoin="round"/><circle cx="4" cy="11.5" r="1.5" fill="#64748B"/><circle cx="10" cy="11.5" r="1.5" fill="#64748B"/></g>
+      <text x="58" y="286" font-family="Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Model Lineup</text>
+    
+
+      <rect x="18" y="314" width="184" height="44" rx="11" fill="#111724" stroke="#1E293B" stroke-width="0.9"/>
+      
+      <g transform="translate(34, 329)"><circle cx="7" cy="7" r="6" fill="none" stroke="#64748B" stroke-width="1.5"/><ellipse cx="7" cy="7" rx="3" ry="6" fill="none" stroke="#64748B" stroke-width="1.2"/><line x1="1" y1="7" x2="13" y2="7" stroke="#64748B" stroke-width="1.2"/></g>
+      <text x="58" y="340" font-family="Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Regional &amp; Plants</text>
+    
+
+      <rect x="18" y="368" width="184" height="44" rx="11" fill="#111724" stroke="#1E293B" stroke-width="0.9"/>
+      
+      <g transform="translate(34, 383)"><polyline points="1,12 5,7 9,9 13,2" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="58" y="394" font-family="Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Finance &amp; EV</text>
+    
+
+  <!-- Bottom Sidebar Status Card -->
+  <rect x="18" y="822" width="184" height="56" rx="12" fill="#111724" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="36" cy="842" r="4" fill="#10B981"/>
+  <text x="48" y="846" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#E2E8F0">FY 2024–2025 LIVE</text>
+  <text x="32" y="864" font-family="Segoe UI, sans-serif" font-size="9" fill="#64748B">BMW Group Audited Data</text>
+
+  <!-- Header -->
+  <text x="246" y="38" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Executive Sales &amp; Electrification Overview</text>
+  <text x="246" y="57" font-family="Segoe UI, sans-serif" font-size="11" fill="#94A3B8">Global Deliveries · BEV Transition · Automotive EBIT · BMW M Record</text>
+  <rect x="246" y="68" width="1330" height="2" rx="1" fill="url(#sapphireLine)" opacity="0.8"/>
+
+  <!-- Filter Slicer Tray -->
+  <rect x="246" y="82" width="1330" height="46" rx="12" fill="#111724" stroke="#1E293B" stroke-width="1"/>
+
+  
+      <!-- TOP 5 MULTI-LAYER KPI CARDS (y=142, h=118) -->
+      <g filter="url(#softGlow)">
+        
+          <rect x="246" y="142" width="254" height="118" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+          <rect x="246" y="142" width="254" height="3" rx="1.5" fill="#1C69D4"/>
+          <circle cx="478" cy="164" r="4.5" fill="#1C69D4" opacity="0.85"/>
+          <text x="262" y="168" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.9">GLOBAL DELIVERIES</text>
+        
+          <rect x="515" y="142" width="254" height="118" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+          <rect x="515" y="142" width="254" height="3" rx="1.5" fill="#00A0E3"/>
+          <circle cx="747" cy="164" r="4.5" fill="#00A0E3" opacity="0.85"/>
+          <text x="531" y="168" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.9">GROUP REVENUE</text>
+        
+          <rect x="784" y="142" width="254" height="118" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+          <rect x="784" y="142" width="254" height="3" rx="1.5" fill="#10B981"/>
+          <circle cx="1016" cy="164" r="4.5" fill="#10B981" opacity="0.85"/>
+          <text x="800" y="168" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.9">AUTO EBIT MARGIN</text>
+        
+          <rect x="1053" y="142" width="254" height="118" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+          <rect x="1053" y="142" width="254" height="3" rx="1.5" fill="#38BDF8"/>
+          <circle cx="1285" cy="164" r="4.5" fill="#38BDF8" opacity="0.85"/>
+          <text x="1069" y="168" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.9">BEV ELECTRIC SHARE</text>
+        
+          <rect x="1322" y="142" width="254" height="118" rx="14" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+          <rect x="1322" y="142" width="254" height="3" rx="1.5" fill="#E2231A"/>
+          <circle cx="1554" cy="164" r="4.5" fill="#E2231A" opacity="0.85"/>
+          <text x="1338" y="168" font-family="Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.9">BMW M GMBH RECORD</text>
+        
+      </g>
+      <!-- ROW 2: Hero Banner + Monthly BEV Trajectory + On-Time Gauge -->
+      <g filter="url(#softGlow)">
+        <rect x="246" y="274" width="440" height="284" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+        <rect x="702" y="274" width="570" height="284" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+        <rect x="1288" y="274" width="288" height="284" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+      </g>
+      <!-- ROW 3: Top Models + Regional Volume vs BEV + Financing Donut -->
+      <g filter="url(#softGlow)">
+        <rect x="246" y="574" width="480" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+        <rect x="742" y="574" width="410" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+        <rect x="1168" y="574" width="408" height="304" rx="16" fill="url(#cardGrad)" stroke="#223049" stroke-width="1"/>
+      </g>
+    
+</svg>
