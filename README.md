@@ -1,50 +1,59 @@
 # BMW Group global executive dashboard (Power BI)
 
-![BMW Group M4 Studio Visual](assets/bmw-dark-hero.jpg)
-
 A 4-page **Power BI Project (`.pbip`)** analyzing **BMW Group FY 2024–2025** global vehicle deliveries, battery-electric (BEV) adoption, regional performance, model-series profitability, and automotive EBIT margins.
-
----
-
-## Executive overview
-
-This project models official BMW Group delivery and financial figures across 4 global territories, 8 market regions, and 9 model families. It pairs a star-schema tabular model (`model.bim`) with a custom dark-carbon visual layer (`BMW_Executive_Dark_Theme.json`), 1600×900 vector page backgrounds, and native DAX SVG measures (`ImageUrl`) for inline progress bars and margin badges.
-
-### Business questions answered
-- Which BMW model families drive the highest delivery volume versus the highest automotive EBIT margin?
-- How is battery-electric (BEV) and plug-in hybrid (PHEV) penetration shifting across Europe, China, the Americas, and the Rest of World?
-- How do quarterly revenues and EBIT margins track against BMW Group's 5–7% automotive guidance corridor?
-- Which financing channels and global logistics modes carry the highest delivery share?
 
 ---
 
 ## Dashboard screenshots
 
-### 1. Executive Overview
+### 1. Executive overview
 ![Executive Overview](assets/Screenshot%202026-12-08%20175239.png)
 
-### 2. Model Lineup
+### 2. Model lineup
 ![Model Lineup](assets/Screenshot%202026-12-08%20175357.png)
 
-### 3. Regional & Plants
+### 3. Regional and plants
 ![Regional and Plants](assets/Screenshot%202026-12-08%20175436.png)
 
-### 4. Finance & EV
+### 4. Finance and EV
 ![Finance and EV](assets/Screenshot%202026-12-08%20175455.png)
-
-### Report pages
-| Page | Focus | Key visuals |
-| :--- | :--- | :--- |
-| **1. Executive Overview** | C-suite KPI summary and monthly velocity | 5 dual-layer KPI cards (deliveries, revenue, EBIT margin, BEV share, BMW M record), studio hero visual, monthly electrified vs. total combo chart, on-time delivery radial gauge (95% target), top model families bar chart, regional volume vs. BEV column chart, financing mix donut |
-| **2. Model Lineup** | Model-series economics and EV penetration | Volume vs. EBIT margin combo chart, revenue share by segment donut, executive model matrix with native DAX SVG BEV progress bars and EBIT tier badges |
-| **3. Regional & Plants** | Global manufacturing footprint and logistics | Dark global bubble map (`Latitude` / `Longitude`), shipment mode logistics donut, manufacturing hubs profitability matrix |
-| **4. Finance & EV** | Quarterly financial cadence and powertrain shift | Quarterly revenue (€B) and EBIT margin combo chart, EBIT profit contribution treemap by series, monthly BEV / PHEV / ICE stacked area curve |
 
 ---
 
-## Data model architecture
+## Dataset source and methodology
 
-The semantic model uses a **star schema** with one fact table (`BMW_Sales_Fact`, 1,728 rows at Year × Month × Region × Model grain) joined via one-to-many relationships to three dimension tables and a dedicated `_Measures` table.
+The dataset in `data/` is modeled from official **BMW Group Annual Reports and Delivery Releases (FY 2024 and FY 2025)**:
+- **Global deliveries:** 2,450,854 units (2024) and 2,463,681 units (2025)
+- **Battery-electric (BEV) deliveries:** 426,536 units / 17.4% share (2024) and ~441,000 units / 17.9% share (2025)
+- **BMW M GmbH deliveries:** 206,582 units (2024) and 213,457 units (2025, 14th consecutive record)
+- **Automotive EBIT margin:** 6.3% (2024) and 5.3% (2025, within the 5–7% guidance corridor)
+- **Granularity:** Disaggregated into a 1,728-row star-schema fact table (`2 Years × 12 Months × 8 Markets × 9 Model Families`) calibrated to BMW Group regional, model-series, and financial totals.
+
+---
+
+## Tools and Power BI features used
+
+- **Power BI Desktop (`.pbip` Project format):** Source-controlled report definition (`report.json`) and tabular semantic model (`model.bim`, compatibility level `1567`).
+- **Power Query M:** Automated UTF-8 CSV ingestion (`Csv.Document`), header promotion, and strict column typing across all 4 tables.
+- **Star-Schema Data Modeling:** One-to-many single-direction relationships connecting `BMW_Sales_Fact` to `BMW_Calendar_Dim` (marked as Date table), `BMW_Models_Dim`, and `BMW_Regions_Dim`.
+- **DAX Analytics & Time Intelligence:** Centralized `_Measures` table covering deliveries, BEV/PHEV/xEV share, automotive EBIT (€B and margin %), BMW M record tracking, YoY growth (`SAMEPERIODLASTYEAR`), and dynamic KPI context subtitles.
+- **Native DAX SVG Visuals (`dataCategory: ImageUrl`):** Custom UTF-8 SVG progress bars (`SVG BEV Progress`) and color-coded status pills (`SVG Margin Badge`: `ELITE`, `STRONG`, `WATCH`) rendered directly inside Power BI tables with zero external AppSource visuals.
+- **UX & Navigation Engineering:** Custom dark-carbon theme (`BMW_Executive_Dark_Theme.json`), 4 page-specific 1600×900 vector canvas backgrounds (`assets/bg-*.svg`), active sidebar navigation hitboxes (`PageNavigation` action buttons), and synchronized Year, Segment, and Region slicers.
+
+---
+
+## Visualizations used by page
+
+| Page | Visualizations used | Business questions answered |
+| :--- | :--- | :--- |
+| **1. Executive Overview** | 5 dual-layer KPI cards (callout + dynamic subtitle), Line and Stacked Column Combo Chart, Radial Gauge (95% target), Clustered Bar Chart, Clustered Column Chart, Donut Chart | Overall sales, revenue, EBIT margin, BEV share, BMW M record, monthly delivery velocity, on-time delivery performance, top series, and financing mix |
+| **2. Model Lineup** | Line and Clustered Column Combo Chart, Donut Chart, Executive Table with native DAX SVG progress bars and margin badges | Volume vs. EBIT margin by model series, revenue share by vehicle segment, and model-level BEV penetration and profitability tier |
+| **3. Regional & Plants** | Dark Global Bubble Map (`Latitude` / `Longitude`), Donut Chart, Manufacturing Hubs Table with native DAX SVG telemetry | Geographic delivery footprint, global shipment/logistics modes (Ro-Ro, Rail, Carrier), and plant hub profitability |
+| **4. Finance & EV** | Line and Clustered Column Combo Chart, Treemap, Stacked Area Chart | Quarterly revenue (€B) and EBIT margin cadence, EBIT profit contribution by series, and monthly BEV / PHEV / ICE powertrain shift |
+
+---
+
+## Data model (star schema)
 
 ```mermaid
 erDiagram
@@ -99,49 +108,13 @@ erDiagram
     }
 ```
 
----
-
-## Tools and technologies used
-
-| Layer | Technology / Format | Purpose |
-| :--- | :--- | :--- |
-| **BI Platform** | Power BI Desktop (`.pbip` Project format) | Version-controlled report (`report.json`) and semantic model (`model.bim`) |
-| **Data Storage** | Flat-file relational CSVs (`data/*.csv`) | Portable star-schema dataset calibrated to official BMW Group 2024–2025 figures |
-| **ETL / Ingestion** | Power Query M (`Csv.Document`) | Typed ingestion, header promotion, and schema enforcement |
-| **Analytics Engine** | DAX (Tabular Model 1567) | Core KPIs, time-intelligence YoY calculations, dynamic card subtitles, and native SVG `ImageUrl` visuals |
-| **Visual Design** | Custom Theme JSON + 1600×900 Vector SVGs | Dark carbon obsidian canvas (`#090C12`), BMW Sapphire (`#1C69D4`), M-Cyan (`#00A0E3`), and M-Red (`#E2231A`) |
-
-For the full data dictionary, DAX formula catalog, and design specifications, see [DOCUMENTATION.md](DOCUMENTATION.md).
+For the full column-level data dictionary, DAX formulas, and theme specifications, see [DOCUMENTATION.md](DOCUMENTATION.md).
 
 ---
 
-## Repository structure
+## How to open locally in Power BI Desktop
 
-```text
-bmw-executive-dashboard/
-├── BMW_Executive_Dashboard/
-│   ├── BMW_Executive_Dashboard.pbip             # Main Power BI Project entry file
-│   ├── BMW_Executive_Dashboard.Report/          # Report layout, visuals, and theme resources
-│   └── BMW_Executive_Dashboard.SemanticModel/   # Tabular model (model.bim) and DAX measures
-├── data/
-│   ├── BMW_Sales_Fact.csv                       # 1,728 fact records (FY 2024–2025)
-│   ├── BMW_Models_Dim.csv                       # 9 BMW Group model families
-│   ├── BMW_Regions_Dim.csv                      # 8 markets with hub plants and coordinates
-│   └── BMW_Calendar_Dim.csv                     # Monthly calendar dimension (2024–2025)
-├── assets/                                      # Vector canvas backgrounds and studio hero image
-├── BMW_DAX_Measures.dax                         # Full DAX measure library
-├── BMW_Executive_Dark_Theme.json                # Power BI dark theme JSON
-├── PowerBI_Build_Guide.md                       # Manual assembly guide
-└── DOCUMENTATION.md                             # Complete technical documentation
-```
-
----
-
-## How to open and run locally
-
-1. Clone or download this repository to your Windows machine.
-2. Install **Power BI Desktop** (free from Microsoft Store or powerbi.microsoft.com).
-3. Open `BMW_Executive_Dashboard/BMW_Executive_Dashboard.pbip`.
-4. Click **Home -> Refresh** so Power BI loads the local CSV files into memory.
-5. *(For the Global Map on Page 3)* Go to **File -> Options and settings -> Options -> Global -> Security**, enable **Use Map and Filled Map visuals**, click **OK**, and restart Power BI Desktop.
-6. *(Optional)* Update the CSV file paths in **Transform data -> Data source settings** if you cloned the repository into a different directory.
+1. Clone or download this repository.
+2. Open `BMW_Executive_Dashboard/BMW_Executive_Dashboard.pbip` in **Power BI Desktop**.
+3. Click **Home -> Refresh** to load the CSV tables from `data/`.
+4. *(For the Global Map on Page 3)* Enable **File -> Options and settings -> Options -> Global -> Security -> Use Map and Filled Map visuals** and restart Power BI Desktop.
